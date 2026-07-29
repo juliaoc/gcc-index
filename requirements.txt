@@ -1,0 +1,19 @@
+# Pipeline
+duckdb==1.5.3
+pyarrow==24.0.0
+polars==1.41.0
+pandas==3.0.3
+numpy==2.4.6
+lxml==6.1.1
+psutil==7.2.2
+
+# Inferência de gênero
+br-gender==0.1.0
+gender-guesser==0.4.0
+
+# Figuras e planilhas
+matplotlib==3.10.9
+openpyxl==3.1.5
+
+# Notebooks
+jupyter==1.1.1

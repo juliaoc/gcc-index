@@ -1,0 +1,15 @@
+# Ambiente virtual e caches Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dados, figuras e resultados (não fazem parte deste repositório)
+dados/
+figuras/
+resultados/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
