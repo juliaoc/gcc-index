@@ -53,8 +53,8 @@ A ordem é: preparar a base de gênero (`04`, `06`, `07`, com as verificações 
 `auxiliares/`), extrair e validar o grafo (`09`, `10`), cruzar autores com gênero
 (`11`), calcular e classificar o indicador (`12`, `16`), montar as bases
 analíticas (`17`, `19`, `20`) e, por fim, as extensões: estabilidade da
-classificação (`25`), comparação com a área (`26`) e recorte temporal (`23`,
-`24`, `27`).
+classificação (`25`), comparação com a área (`26`), recorte temporal (`23`,
+`24`, `27`) e alcance temporal da coleta (`28`).
 
 Cada script grava um relatório em `.txt` e `.json` no fim da execução, com as
 contagens e validações daquela etapa.
